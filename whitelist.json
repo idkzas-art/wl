@@ -3,5 +3,55 @@
     "604159":  { "level": 999, "note": "devor" },
     "75434894": { "level": 999, "note": "jb" },
     "1323040":   { "level": 999, "note": "cc" },
+    "2821100155":  { "level": 999, "note": "Cami_exiled (dev)" },
+    "9483040166":  { "level": 999, "note": "Greenie" },
+    "4940357204":  { "level": 999, "note": "meno / fafa" },
+    "1534146802":  { "level": 999, "note": "EYYYYYYYY... aura moments" },
+    "142963982":   { "level": 999, "note": "Mister Steven Abdullah (Dev)" },
+    "1095681697":  { "level": 999, "note": "Jariv" },
+    "1320504440":  { "level": 999, "note": "Poo" },
+    "105733982":   { "level": 999, "note": "Socie" },
+
+    "1964889":     { "level": 10,   "note": "Choi (admin) temp 10 og 5" },
+    "96222053":     { "level": 10,   "note": "Zchur (admin) temp 10 og 5" },
+
+    
+    "208553081":   { "level": 10,  "note": "feeblebeebop (dev)" },
+    "83707931":    { "level": 10,  "note": "Art.exe / arty (dev)" },
+    "1163981623":  { "level": 10,  "note": "Cevi (dev)" },
+
+    "1416074156":  { "level": 5,   "note": "Juan (Admin Head)" },
+    "1026874570":  { "level": 5,   "note": "Award (Admin Head)" },
+    "24462100":    { "level": 5,   "note": "Fabric (Sr admin or smth)" },
+    "560425794":   { "level": 5,   "note": "Maric (Sr admin or smth)" },
+
+    "556647394":   { "level": 4,   "note": "unkwph (admin)" },
+    "2366355550":  { "level": 4,   "note": "Snoobert (admin)" },
+
+    
+    "16523931":    { "level": 3,   "note": "Joestar (Sr Mod)" },
+    "544207325":   { "level": 3,   "note": "Ultimate insane (Mod)" },
+    "2269104836":  { "level": 3,   "note": "Xhen (Mod)" },
+    "713443264":   { "level": 3,   "note": "Spook (Mod)" },
+
+    "3154905159":  { "level": 2, "note": "PandaGuy? (Ballencer)" },
+
+    
+    "80755534":    { "level": 2, "note": "Eyvening (trello)" },
+    "3847975987":  { "level": 2, "note": "damnsavo (trello)" },
+    "906313663":   { "level": 2, "note": "mlofgren15 (trello)" },
+    "601510209":   { "level": 2, "note": "Lunaticlypse (trello)" },
+    "5223859681":  { "level": 2, "note": "kozuyashi (trello)" },
+    "106240953":   { "level": 2, "note": "gokugod95 (trello)" }
+
+    
+  },
+  "brownie": {
+    "userID": 8817659721,
+    "rolls": [
+      { "chance": 70, "level": 1 },
+      { "chance": 20, "level": 2 },
+      { "chance": 10, "level": 5 }
+    ]
   }
 }
